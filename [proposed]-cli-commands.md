@@ -21,7 +21,7 @@ To call commands in the item context you add `item` as the context: `pie item ..
 * pie item clean - clean the item 
 * pie item preview - run server that renders the item
 
-Some alternate proposals: 
+### Some alternate proposals: 
 
 https://gist.github.com/edeustace/08be55678f33a04c228fb302a17cc420
 
