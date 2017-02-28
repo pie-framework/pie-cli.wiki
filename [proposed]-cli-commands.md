@@ -1,14 +1,21 @@
 There are 2 contexts where you can run a `pie` command: 
-* at the root of a pie
-* in a pie item directory
+* at the root of a pie package - the default context
+* in a pie item directory - the item context
 
-## root of pie commands
+I propose that the commands allow defining these context.
+
+The implicit context is `pie`. 
+The proposed command structure is: `pie [context] [cmd] [...options]`
+
+## default context
 
 * pie preview - run server w/ catalog ui, displaying readme etc, uses `docs/demo` as the item src
 * pie publish - build catalog archive and send to catalog host
 * pie clean - clean `docs/demo`
 
-## pie item directory commands
+## item context 
+
+To call commands in the item context you add `item` as the context: `pie item ...`
 
 * pie item pack - pack the item
 * pie item clean - clean the item 
