@@ -1,4 +1,4 @@
-In the src, we have the notion of an app type. We use these to build and/or serve a pie item, but with a different ui, or with modifications to the bundle. They also allow you to add build/prepare additional files beyond js.
+In the src, we have the notion of an app type. These define what gets built/served. We use these to build and/or serve a pie item, but with a different ui, or with modifications to the bundle. They also allow you to add build/prepare additional files beyond js.
 
 The app types are: 
 
