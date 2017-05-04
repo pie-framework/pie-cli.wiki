@@ -9,6 +9,8 @@ The app types are:
 
 There is a proposal to expose some of this control to the end user. This could range from allowing full control (via an app type module to be plugged in), to limited options (like just adding flags to allow certain libs to be externalized).
 
+Allowing full control via a pluggable module, allows the end user to do many things, to prepare something for the context within which they'd like to run. For example, for the example site the module could create a mega bundle of multiple items that could run on a single page.
+
 > Note: We still don't have any version checking for a regular build. So if there are 2 pie elements that depend on the same framework but with breaking versions, we use npm to bundle that. But some frameworks make use of the global namespace, at which point we may have issues. It may be that the version checking below should be included more generally with the ability to add external version ranges.
 
 
