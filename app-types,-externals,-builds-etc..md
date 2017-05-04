@@ -23,6 +23,8 @@ Allowing externals means that version control of the externalized lib will no lo
   * run time safeguard -> 
 * As part of the manifest, the external lib version should be reported (refined to a range and resolved version). To allow a developer wishing to run the bundle in the targeted context do their own checks that the item is likely to run successfully.
 
+## Examples
+
 ```
 pie pack --external react@^16.0.0 # externalise react and the context within which the bundle will run will satisfy the `^16.0.0` range.
 ```
